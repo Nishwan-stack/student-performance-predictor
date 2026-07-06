@@ -1,0 +1,4 @@
+Model,MAE,MSE,RMSE,R2 Score,CV R2 Mean,CV R2 Std
+Linear Regression,5.041,40.499,6.364,0.6859,0.6859,0.0405
+Random Forest Regressor,5.884,54.555,7.386,0.5769,0.6471,0.0362
+Decision Tree Regressor,7.056,76.409,8.741,0.4074,0.5195,0.0451
